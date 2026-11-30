@@ -165,6 +165,56 @@ body {
   gap: 0.5rem;
 }
 
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.toolbar-search {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+
+.toolbar-filter {
+  flex: 0 1 190px;
+}
+
+.toolbar-label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #4b5563;
+}
+
+.toolbar-input,
+.toolbar-select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  font-size: 0.9375rem;
+  font-family: inherit;
+  background-color: #ffffff;
+  color: #111827;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.875rem;
+  margin-top: 1.25rem;
+}
+
+.page-current {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: #374151;
+}
+
 .state-box {
   background-color: #ffffff;
   border: 1px solid #e5e7eb;
@@ -324,6 +374,16 @@ body {
   }
   .main-content {
     padding: 1rem 0.75rem 2rem;
+  }
+
+  .toolbar {
+    flex-direction: column;
+  }
+
+  .toolbar-search,
+  .toolbar-filter {
+    width: 100%;
+    flex: none;
   }
 
   .table-card {
